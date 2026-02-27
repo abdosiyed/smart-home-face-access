@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Saved unknown faces (runtime output)
+unknown_faces/
+
+# Models (large binary files)
+models/*.caffemodel
+models/*.onnx
+models/*.prototxt
